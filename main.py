@@ -5,7 +5,7 @@
 '''
 import random
 computer= random.choice([-1,1,0])
-youstr=input("Enter your choice : ")
+youstr=input("Enter your choice (s for snake,w for water,g for gun) : ")
 youdict={"s":1,"w":-1,"g":0}
 you=youdict[youstr]
 reversedict={1:"snake",-1:"water",0:"gun"}
